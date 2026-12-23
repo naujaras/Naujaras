@@ -3,20 +3,201 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-    <title>Naujarás Sevilla | Estancias con Jacuzzi XXL</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Metadatos SEO y GEO para buscadores tradicionales y motores de respuesta IA -->
+    <title>Naujarás Sevilla | Habitaciones y Ático con Jacuzzi XXL y Piscina Climatizada</title>
     <meta name="description"
-        content="Estancias románticas con Jacuzzi XXL en Sevilla. Consulta disponibilidad, información y reserva online.">
+        content="Alojamientos privados con jacuzzi XXL en Sevilla y ático con piscina privada climatizada en invierno. Reserva online por turnos de día, noche o día entero en Calle Pablo de Rojas, 7.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://www.naujaras.com/">
+    <link rel="alternate" type="text/plain" title="Información estructurada para LLMs" href="https://www.naujaras.com/llms.txt">
 
-    <!-- Fonts (Same as Web App) -->
+    <!-- Open Graph / Redes sociales y vista previa en WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Naujarás Sevilla">
+    <meta property="og:title" content="Naujarás Sevilla | Habitaciones y Ático con Jacuzzi XXL">
+    <meta property="og:description" content="Estancias románticas privadas en Sevilla con jacuzzi XXL y ático con piscina privada climatizada en invierno. Consulta disponibilidad y reserva online.">
+    <meta property="og:url" content="https://www.naujaras.com/">
+    <meta property="og:image" content="https://www.naujaras.com/images/Atico_1.jpg">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Naujarás Sevilla | Habitaciones y Ático con Jacuzzi XXL">
+    <meta name="twitter:description" content="Alojamientos privados con jacuzzi XXL y piscina climatizada en Sevilla. Turnos de día, noche o día entero.">
+    <meta name="twitter:image" content="https://www.naujaras.com/images/Atico_1.jpg">
+
+    <!-- Precarga prioritaria de la imagen principal (LCP) para acelerar drásticamente la carga en móvil -->
+    <link rel="preload" as="image" href="images/Atico_1.jpg" fetchpriority="high">
+
+    <!-- Carga asíncrona de Google Fonts para eliminar el bloqueo de renderizado (-740 ms en móvil) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style"
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Josefin+Sans:wght@300;400;700&display=swap">
     <link
         href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Josefin+Sans:wght@300;400;700&display=swap"
-        rel="stylesheet">
+        rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Josefin+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+    </noscript>
 
     <!-- Custom Chat Styles -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Datos estructurados JSON-LD (Schema.org) para Google y motores de IA (GEO) -->
+    <!-- Por qué: permite a Google, ChatGPT, Perplexity y Gemini extraer dirección, alojamientos, horarios, servicios y FAQs sin recargar la portada móvil -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LodgingBusiness",
+          "@id": "https://www.naujaras.com/#lodging",
+          "name": "Naujarás Sevilla",
+          "alternateName": "Naujarás",
+          "description": "Alojamientos turísticos privados en Sevilla especializados en escapadas románticas con jacuzzi XXL y ático con piscina privada climatizada en invierno. Reserva online por turnos de día, noche o día entero.",
+          "url": "https://www.naujaras.com/",
+          "image": [
+            "https://www.naujaras.com/images/Atico_1.jpg",
+            "https://www.naujaras.com/images/Estudio_1.jpg",
+            "https://www.naujaras.com/images/Habitacion_1.jpg"
+          ],
+          "telephone": "+34677222166",
+          "email": "naujaras@proton.me",
+          "priceRange": "€€",
+          "currenciesAccepted": "EUR",
+          "paymentAccepted": "Tarjeta bancaria, Bizum, Transferencia bancaria, Ingreso en cajero (Monedero Virtual)",
+          "petsAllowed": false,
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Calle Pablo de Rojas, 7",
+            "addressLocality": "Sevilla",
+            "addressRegion": "Andalucía",
+            "postalCode": "41008",
+            "addressCountry": "ES"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Sevilla"
+          },
+          "amenityFeature": [
+            { "@type": "LocationFeatureSpecification", "name": "Jacuzzi XXL privado", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Piscina privada climatizada en invierno (Ático)", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "WiFi gratuito", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Climatización", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Smart TV 43 pulgadas", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Decoración romántica opcional", "value": true }
+          ],
+          "containsPlace": [
+            {
+              "@type": "Suite",
+              "name": "Ático con piscina privada climatizada y jacuzzi XXL",
+              "description": "Ático exclusivo en 4ª planta en Sevilla con piscina privada (climatizada en invierno y descubierta en verano), jacuzzi XXL, terraza, cama de matrimonio de 135 cm, sofá chaise longue, Smart TV 43 pulgadas, nevera, microondas y cafetera. Turnos de Día (13:00-20:00, hasta 4 personas), Noche (22:00-11:00, máx. 2 personas) y Día Entero.",
+              "occupancy": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 4 }
+            },
+            {
+              "@type": "Apartment",
+              "name": "Estudio con jacuzzi XXL",
+              "description": "Estudio privado en Sevilla para parejas equipado con jacuzzi XXL, cama de matrimonio de 135 cm, sofá chaise longue, ducha de cabina, Smart TV 43 pulgadas, nevera, microondas y cafetera. Turnos de Día (11:30-18:30), Noche (20:00-10:00) y Día Entero.",
+              "occupancy": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 2 }
+            },
+            {
+              "@type": "HotelRoom",
+              "name": "Habitación con jacuzzi XXL",
+              "description": "Habitación privada romántica en Sevilla con jacuzzi XXL, ducha de cabina, cama de matrimonio de 135 cm, Smart TV 43 pulgadas, nevera, microondas y cafetera. Turnos de Día (13:30-19:30), Noche (21:00-12:00) y Día Entero.",
+              "occupancy": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 2 }
+            }
+          ],
+          "potentialAction": {
+            "@type": "ReserveAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://bookingjlfinal.vercel.app/",
+              "actionPlatform": [
+                "http://schema.org/DesktopWebPlatform",
+                "http://schema.org/MobileWebPlatform"
+              ]
+            },
+            "result": {
+              "@type": "LodgingReservation",
+              "name": "Reserva online en Naujarás Sevilla"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.naujaras.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Qué alojamientos ofrece Naujarás en Sevilla y qué incluye cada uno?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Naujarás dispone de tres estancias privadas en Sevilla: el Ático con piscina privada (climatizada en invierno) y jacuzzi XXL, el Estudio con jacuzzi XXL y la Habitación con jacuzzi XXL. Todas incluyen cama de matrimonio de 135 cm, ducha de cabina, Smart TV de 43 pulgadas, WiFi gratuito, climatización, nevera, microondas, cafetera, toallas, albornoces, sábanas, gel, champú y secador."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿La piscina del Ático está climatizada todo el año?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "En invierno la piscina privada del Ático está climatizada para poder disfrutarla con agua caliente. En verano permanece descubierta y a temperatura ambiente."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué horarios y modalidades de estancia se pueden reservar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Puedes reservar por turno de Día, turno de Noche o Día Entero (y sumar varios días seguidos). Ático: Día 13:00–20:00 y Noche 22:00–11:00. Estudio: Día 11:30–18:30 y Noche 20:00–10:00. Habitación: Día 13:30–19:30 y Noche 21:00–12:00."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Dónde está situado Naujarás Sevilla y hay aparcamiento?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Naujarás está ubicado en Calle Pablo de Rojas nº 7, 41008 Sevilla. No dispone de parking privado, pero cuenta con zona azul y parkings públicos muy cerca."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cómo se reserva y qué métodos de pago se aceptan?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La reserva se realiza directamente online desde la web oficial (naujaras.com) eligiendo estancia, fechas y tramos horarios. Se acepta pago con tarjeta bancaria, Bizum y transferencia a través de Stripe, así como ingreso en efectivo en cajero BBVA o CaixaBank mediante Monedero Virtual."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Se pide fianza y cuáles son las normas principales?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Se solicita una fianza única de 50 € en efectivo a la llegada, que se devuelve íntegramente al salir tras la revisión si todo está correcto. No se admiten mascotas, están prohibidas las fiestas, está prohibido fumar en el interior y no se permite cocinar (sí calentar comida en microondas o pedir a domicilio). Es obligatorio presentar DNI, pasaporte o carnet de conducir en el check-in."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Puedo cambiar la fecha de mi reserva si me surge un imprevisto?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No se realizan devoluciones en dinero, pero puedes posponer tu reserva guardando el saldo en un Monedero Virtual válido durante 6 meses: con 7 días o más de antelación se conserva el 100 % sin coste; entre 7 días y 48 horas se conserva el 50 %; con menos de 48 horas no es posible realizar cambios."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Ofrecéis decoración romántica, de cumpleaños o aniversario?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, al reservar puedes añadir decoración especial (Romántica, Cumpleaños o Aniversario) por 9 €, que incluye pétalos, velas LED, iniciales o números en la cama, guirnalda y globos en cumpleaños o aniversario. También puedes añadir pack de cava o lambrusco con bombones."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -24,33 +205,38 @@
     <!-- ===== HOME SCREEN ===== -->
     <div id="screen-home" class="screen active">
 
-        <div class="hero-banner" style="height: 32vh; min-height: 220px;">
-            <img src="images/Atico_1.png"
-                onerror="if(!this.dataset.tried){this.dataset.tried='true'; this.src='Atico_1.png';}else{this.src='https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&q=80';}"
-                alt="Suite romántica Naujarás con jacuzzi XXL" class="hero-img">
+        <!-- Cabecera compacta móvil para que los 8 botones quepan completos en pantalla sin hacer scroll -->
+        <div class="hero-banner hero-home-compact">
+            <!-- Imagen de portada optimizada a ~95 KB (antes ~1,9 MB) con fetchpriority="high" para mejorar drásticamente el LCP en móvil -->
+            <img src="images/Atico_1.jpg"
+                width="1000" height="572"
+                fetchpriority="high" decoding="async"
+                onerror="if(!this.dataset.tried){this.dataset.tried='true'; this.src='images/Atico_1.png';}else{this.src='https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&q=80';}"
+                alt="Ático con piscina privada climatizada y jacuzzi XXL en Naujarás Sevilla" class="hero-img">
             <div class="hero-overlay-center">
-                <h1 class="hero-title" style="margin-bottom: 0; font-size: 2.8rem;">Naujarás</h1>
+                <h1 class="hero-title">Naujarás</h1>
+                <p class="hero-subtitle">Habitaciones y ático con jacuzzi en Sevilla</p>
             </div>
         </div>
 
-        <main class="hub-buttons" style="padding: 0px 16px 20px;">
-            <!-- Botón de Oferta (Debe estar el primero si existe) -->
-            <button id="hub-offer-btn" class="hub-btn offer-btn" onclick="openOfferModal()">
-                <span class="hub-icon">🔥</span>
-                <span class="hub-label">OFERTA ÚLTIMA HORA</span>
-                <span class="hub-sub">Toca para descubrirla</span>
-            </button>
-
-            <button class="hub-btn" onclick="goTo('screen-info')">
-                <span class="hub-icon">💬</span>
-                <span class="hub-label">Información</span>
-                <span class="hub-sub">Preguntas, normas y asistente</span>
+        <!-- Botonera principal reordenada según nueva jerarquía móvil: Reservar primero en rojo, Disponibilidad debajo y Oferta debajo de Fotos y Vídeos en azul -->
+        <main class="hub-buttons hub-buttons-compact">
+            <button class="hub-btn accent reserve-red" onclick="redirectToBooking(null)">
+                <span class="hub-icon">🔑</span>
+                <span class="hub-label">Reservar</span>
+                <span class="hub-sub">Proceso rápido y directo</span>
             </button>
 
             <button class="hub-btn" onclick="goTo('screen-availability')">
                 <span class="hub-icon">📅</span>
                 <span class="hub-label">Disponibilidad</span>
                 <span class="hub-sub">Consulta fechas libres</span>
+            </button>
+
+            <button class="hub-btn" onclick="goTo('screen-info')">
+                <span class="hub-icon">💬</span>
+                <span class="hub-label">Información</span>
+                <span class="hub-sub">Preguntas, normas y asistente</span>
             </button>
 
             <button class="hub-btn" onclick="goTo('screen-rates')">
@@ -65,10 +251,11 @@
                 <span class="hub-sub">Conoce nuestras estancias</span>
             </button>
 
-            <button class="hub-btn accent" onclick="redirectToBooking(null)">
-                <span class="hub-icon">🔑</span>
-                <span class="hub-label">Reservar</span>
-                <span class="hub-sub">Proceso rápido y directo</span>
+            <!-- Botón de Oferta: mismo azul que los demás y solo visible automáticamente cuando existen ofertas en Drive -->
+            <button id="hub-offer-btn" class="hub-btn offer-btn" onclick="openOfferModal()">
+                <span class="hub-icon">🔥</span>
+                <span class="hub-label">OFERTA ÚLTIMA HORA</span>
+                <span class="hub-sub">Toca para descubrirla</span>
             </button>
 
             <button class="hub-btn" onclick="goTo('screen-cajero')">
@@ -101,6 +288,95 @@
                     💬 Abrir chat del asistente
                 </button>
             </div>
+
+            <!-- Información descriptiva organizada de alojamientos y servicios (SEO + GEO + utilidad directa para el cliente) -->
+            <section class="info-section-block" aria-labelledby="info-rooms-heading">
+                <h3 id="info-rooms-heading" class="info-block-title">Nuestros alojamientos en Sevilla</h3>
+                <p class="info-block-lead">
+                    Ubicados en <strong>Calle Pablo de Rojas nº 7 (Sevilla)</strong>, ofrecemos tres estancias privadas con jacuzzi XXL pensadas para escapadas en pareja, con reserva por turno de Día, Noche o Día Entero.
+                </p>
+
+                <div class="room-summary-grid">
+                    <article class="room-summary-card">
+                        <h4>Ático con piscina privada y jacuzzi XXL</h4>
+                        <p>Ático exclusivo en 4ª planta con terraza, piscina privada (climatizada en invierno y descubierta en verano), jacuzzi XXL, cama de 135 cm, sofá chaise longue, Smart TV 43&quot;, WiFi, climatización, nevera, microondas y cafetera.</p>
+                        <ul class="room-meta-list">
+                            <li><strong>Capacidad:</strong> Máx. 2 personas (hasta 4 en turno de Día, +10 € persona extra).</li>
+                            <li><strong>Horarios:</strong> Día 13:00–20:00 · Noche 22:00–11:00 · Día Entero.</li>
+                        </ul>
+                    </article>
+
+                    <article class="room-summary-card">
+                        <h4>Estudio con jacuzzi XXL</h4>
+                        <p>Amplio estudio privado para parejas equipado con jacuzzi XXL, cama de 135 cm, sofá chaise longue, ducha de cabina, Smart TV 43&quot;, WiFi, climatización, nevera, microondas y cafetera.</p>
+                        <ul class="room-meta-list">
+                            <li><strong>Capacidad:</strong> Máx. 2 personas.</li>
+                            <li><strong>Horarios:</strong> Día 11:30–18:30 · Noche 20:00–10:00 · Día Entero.</li>
+                        </ul>
+                    </article>
+
+                    <article class="room-summary-card">
+                        <h4>Habitación con jacuzzi XXL</h4>
+                        <p>Suite privada romántica con jacuzzi XXL, ducha de cabina, cama de 135 cm, Smart TV 43&quot;, WiFi, climatización, nevera, microondas, cafetera, toallas, albornoces y secador.</p>
+                        <ul class="room-meta-list">
+                            <li><strong>Capacidad:</strong> Máx. 2 personas.</li>
+                            <li><strong>Horarios:</strong> Día 13:30–19:30 · Noche 21:00–12:00 · Día Entero.</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Preguntas frecuentes visibles sincronizadas 1 a 1 con el esquema FAQPage JSON-LD -->
+            <section class="info-section-block" aria-labelledby="info-faq-heading">
+                <h3 id="info-faq-heading" class="info-block-title">Preguntas frecuentes</h3>
+
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>¿Qué alojamientos ofrece Naujarás en Sevilla y qué incluye cada uno?</summary>
+                        <p>Disponemos de tres estancias privadas: el Ático con piscina privada (climatizada en invierno) y jacuzzi XXL, el Estudio con jacuzzi XXL y la Habitación con jacuzzi XXL. Todas incluyen cama de matrimonio de 135 cm, ducha de cabina, Smart TV de 43&quot;, WiFi gratuito, climatización, nevera, microondas, cafetera, toallas, albornoces, sábanas, gel, champú y secador.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>¿La piscina del Ático está climatizada todo el año?</summary>
+                        <p>En invierno la piscina privada del Ático está climatizada para poder disfrutarla con agua caliente. En verano permanece descubierta y a temperatura ambiente.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>¿Qué horarios y modalidades de estancia se pueden reservar?</summary>
+                        <p>Puedes reservar por turno de Día, turno de Noche o Día Entero (y sumar varios días seguidos). Ático: Día 13:00–20:00 y Noche 22:00–11:00. Estudio: Día 11:30–18:30 y Noche 20:00–10:00. Habitación: Día 13:30–19:30 y Noche 21:00–12:00.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>¿Dónde está situado Naujarás Sevilla y hay aparcamiento?</summary>
+                        <p>Estamos en Calle Pablo de Rojas nº 7, 41008 Sevilla. No disponemos de parking privado, pero hay zona azul y parkings públicos muy cerca.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>¿Cómo se reserva y qué métodos de pago se aceptan?</summary>
+                        <p>La reserva se realiza directamente online desde nuestra web (naujaras.com) eligiendo estancia, fechas y tramos horarios. Aceptamos tarjeta bancaria, Bizum y transferencia a través de Stripe, así como ingreso en efectivo en cajero BBVA o CaixaBank mediante Monedero Virtual.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>¿Se pide fianza y cuáles son las normas principales?</summary>
+                        <p>Se solicita una fianza única de 50 € en efectivo a la llegada, que se devuelve íntegramente al salir tras la revisión si todo está correcto. No se admiten mascotas, están prohibidas las fiestas, está prohibido fumar en el interior y no se permite cocinar (sí calentar comida en microondas o pedir a domicilio). Es obligatorio presentar DNI, pasaporte o carnet de conducir en el check-in.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>¿Puedo cambiar la fecha de mi reserva si me surge un imprevisto?</summary>
+                        <p>No se realizan devoluciones en dinero, pero puedes posponer tu reserva guardando el saldo en un Monedero Virtual válido durante 6 meses: con 7 días o más de antelación se conserva el 100 % sin coste; entre 7 días y 48 horas se conserva el 50 %; con menos de 48 horas no es posible realizar cambios.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>¿Ofrecéis decoración romántica, de cumpleaños o aniversario?</summary>
+                        <p>Sí, al reservar puedes añadir decoración especial (Romántica, Cumpleaños o Aniversario) por 9 €, que incluye pétalos, velas LED, iniciales o números en la cama, guirnalda y globos en cumpleaños o aniversario. También puedes añadir pack de cava o lambrusco con bombones.</p>
+                    </details>
+                </div>
+
+                <p class="info-contact-note">
+                    ¿Otra duda? Escríbenos por WhatsApp al <strong>677 222 166</strong> o al correo <strong>naujaras@proton.me</strong>.<br>
+                    <a href="guia-ia.html" style="color: var(--primary); text-decoration: underline; display: inline-block; margin-top: 8px; font-size: 0.85rem;">Ver guía completa de alojamientos y preguntas frecuentes</a>
+                </p>
+            </section>
         </div>
     </div>
 

@@ -1334,3 +1334,249 @@ h6,
 .image-modal-close:hover {
     background: rgba(255, 255, 255, 0.3);
 }
+
+
+/* ===========================
+   SECCIÓN INFO: ALOJAMIENTOS Y FAQS (SEO / GEO)
+   Estilos limpios integrados con la paleta oscura del Hub de Naujarás
+   =========================== */
+.info-section-block {
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+}
+
+.info-block-title {
+    font-size: 1.3rem;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.info-block-lead {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+}
+
+.info-block-lead strong {
+    color: var(--text);
+}
+
+.room-summary-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.room-summary-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+}
+
+.room-summary-card h4 {
+    font-size: 1.05rem;
+    color: var(--text);
+    margin-bottom: 6px;
+}
+
+.room-summary-card p {
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+}
+
+.room-meta-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.room-meta-list strong {
+    color: var(--primary);
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.faq-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 14px;
+    transition: border-color 0.2s ease;
+}
+
+.faq-item[open] {
+    border-color: var(--primary);
+}
+
+.faq-item summary {
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 0.95rem;
+    line-height: 1.35;
+    color: var(--text);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: '+';
+    font-size: 1.2rem;
+    color: var(--primary);
+    flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+    content: '−';
+}
+
+.faq-item p {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.info-contact-note {
+    margin-top: 16px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.info-contact-note strong {
+    color: var(--text);
+}
+
+
+/* ===========================
+   PORTADA MÓVIL COMPACTA (AJUSTE PUNTO 1)
+   Por qué: reduce altura del banner y botones manteniendo >=44px táctil para que los 8 botones se vean sin hacer scroll en móvil
+   =========================== */
+.hero-home-compact {
+    height: 21vh;
+    min-height: 132px;
+    max-height: 185px;
+    aspect-ratio: auto;
+}
+
+.hero-home-compact .hero-title {
+    font-size: 2.25rem;
+    margin-bottom: 2px;
+    line-height: 1.05;
+}
+
+.hero-home-compact .hero-subtitle {
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+.hub-buttons-compact {
+    gap: 6px;
+    padding: 8px 14px 12px;
+    justify-content: flex-start;
+}
+
+.hub-buttons-compact .hub-btn {
+    padding: 8px 12px;
+    min-height: 44px;
+    border-radius: 12px;
+    gap: 10px;
+}
+
+.hub-buttons-compact .hub-icon {
+    font-size: 1.25rem;
+    width: 26px;
+}
+
+.hub-buttons-compact .hub-label {
+    font-size: 0.92rem;
+    line-height: 1.15;
+    flex-shrink: 0;
+}
+
+.hub-buttons-compact .hub-sub {
+    font-size: 0.72rem;
+    line-height: 1.15;
+    margin-top: 0;
+    margin-left: auto;
+    text-align: right;
+    max-width: 44%;
+}
+
+/* Botón principal "Reservar" arriba y en rojo destacado */
+.hub-btn.accent.reserve-red {
+    background: linear-gradient(135deg, #c81d25, #e32636);
+    border-color: #ff4d5a;
+    box-shadow: 0 4px 14px rgba(200, 29, 37, 0.45);
+}
+
+.hub-btn.accent.reserve-red:hover {
+    border-color: #ff7a84;
+    box-shadow: 0 6px 20px rgba(227, 38, 54, 0.55);
+}
+
+.hub-btn.accent.reserve-red .hub-sub {
+    color: rgba(255, 255, 255, 0.92);
+}
+
+/* Botón "Oferta última hora": ahora con el mismo azul estándar que el resto de botones (se mantiene oculto salvo que existan ofertas en Drive) */
+.hub-buttons-compact .offer-btn {
+    background: var(--surface) !important;
+    border-color: var(--border) !important;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4) !important;
+    animation: none !important;
+}
+
+.hub-buttons-compact .offer-btn .hub-label {
+    color: var(--text) !important;
+    font-size: 0.86rem;
+}
+
+.hub-buttons-compact .offer-btn .hub-sub {
+    color: var(--text-muted) !important;
+}
+
+/* En pantallas de escritorio damos un poco más de aire manteniendo la proporción */
+@media (min-width: 640px) {
+    .hero-home-compact {
+        height: 26vh;
+        max-height: 230px;
+    }
+
+    .hub-buttons-compact {
+        max-width: 560px;
+        width: 100%;
+        margin: 0 auto;
+        gap: 8px;
+        padding: 14px 16px 20px;
+    }
+
+    .hub-buttons-compact .hub-btn {
+        padding: 10px 16px;
+        min-height: 50px;
+    }
+}

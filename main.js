@@ -5,31 +5,31 @@ const CONFIG = {
     rooms: {
         atico: {
             name: 'Ático Naujarás',
-            desc: 'Suite de lujo con jacuzzi XXL privado en terraza, cama king size y vistas espectaculares. Ideal para escapadas románticas premium. (Nota: Acceso por ascensor hasta la planta anterior, luego un pequeño tramo de escaleras).',
+            desc: 'Suite de lujo con piscina privada (climatizada en invierno) y jacuzzi XXL en terraza, cama de matrimonio y vistas espectaculares. Ideal para escapadas románticas. (Nota: Acceso por ascensor hasta la planta anterior, luego un pequeño tramo de escaleras).',
             availability: 'Disponibilidad alta entre semana',
             bookingUrl: 'https://bookingjlfinal.vercel.app/?room=atico',
-            media: 'images/Atico_1.png'
+            media: 'images/Atico_1.jpg'
         },
         habitacion: {
             name: 'Habitación Naujarás',
             desc: 'Nuestra opción más equilibrada. Jacuzzi XXL, ambiente relajante y total privacidad. Equipada con ducha de cabina y acabados premium.',
             availability: 'Disponible la mayoría de fechas',
             bookingUrl: 'https://bookingjlfinal.vercel.app/?room=habitacion',
-            media: 'images/Habitacion_1.png'
+            media: 'images/Habitacion_1.jpg'
         },
         estudio: {
             name: 'Estudio Naujarás',
             desc: 'Espacio acogedor con jacuzzi XXL integrado, diseño moderno y luz natural. Equipado con ducha de cabina y todas las comodidades para una estancia íntima.',
             availability: 'Suele agotarse los fines de semana',
             bookingUrl: 'https://bookingjlfinal.vercel.app/?room=estudio',
-            media: 'images/Estudio_1.png'
+            media: 'images/Estudio_1.jpg'
         }
     },
     FAQ: [
-        { question: '¿Cómo funciona la fianza?', answer: 'Se entrega en efectivo a la llegada y se devuelve a la salida tras revisar la estancia.' },
-        { question: '¿Puedo llevar invitados?', answer: 'No, la capacidad máxima es de 2 personas (salvo extras en Ático día).' },
-        { question: '¿Hay parquing?', answer: 'No disponemos de parquing privado, hay zona azul y parkings públicos cerca.' },
-        { question: '¿Se puede fumar?', answer: 'No, está prohibido fumar en todas las instalaciones (incluida la terraza del Ático).' }
+        { question: '¿Cómo funciona la fianza?', answer: 'Se entrega en efectivo a la llegada (50 €) y se devuelve a la salida tras revisar la estancia.' },
+        { question: '¿Puedo llevar invitados?', answer: 'No, la capacidad máxima es de 2 personas (salvo extras en Ático día hasta 4 personas).' },
+        { question: '¿Hay parking?', answer: 'No disponemos de parking privado, hay zona azul y parkings públicos cerca.' },
+        { question: '¿Se puede fumar?', answer: 'No, está prohibido fumar en todas las instalaciones interiores.' }
     ]
 };
 
@@ -547,25 +547,25 @@ window.goTo = function(screenId, params) {
     }
 };
 
-// --- MEDIA / GALLERY ---
+// --- MEDIA / GALLERY (Imágenes optimizadas en JPEG ligero para carga rápida en móvil) ---
 const GALLERY = {
     atico: [
         { type: '3d-tour', src: 'https://my.matterport.com/show/?m=jMSbKFEtoSa' },
         { type: 'local-video', src: 'https://bookingjlfinal.vercel.app/videos/atico1.mp4' },
         { type: 'local-video', src: 'https://bookingjlfinal.vercel.app/videos/atico2.mp4' },
         { type: 'local-video', src: 'https://bookingjlfinal.vercel.app/videos/atico3.mp4' },
-        { type: 'image', src: 'images/Atico_1.png' },
-        { type: 'image', src: 'images/Atico_2.png' },
-        { type: 'image', src: 'images/Atico_3.png' }
+        { type: 'image', src: 'images/Atico_1.jpg', alt: 'Ático Naujarás Sevilla con piscina privada climatizada' },
+        { type: 'image', src: 'images/Atico_2.jpg', alt: 'Jacuzzi XXL en el Ático Naujarás Sevilla' },
+        { type: 'image', src: 'images/Atico_3.jpg', alt: 'Interior del Ático Naujarás Sevilla' }
     ],
     estudio: [
         { type: '3d-tour', src: 'https://my.matterport.com/show/?m=tTPuVY8puvu&ss=11&sr=-1.09,1.38' },
         { type: 'local-video', src: 'https://bookingjlfinal.vercel.app/videos/estudio1.mp4' },
         { type: 'local-video', src: 'https://bookingjlfinal.vercel.app/videos/estudio2.mp4' },
         { type: 'local-video', src: 'https://bookingjlfinal.vercel.app/videos/estudio3.mp4' },
-        { type: 'image', src: 'images/Estudio_1.png' },
-        { type: 'image', src: 'images/Estudio_2.png' },
-        { type: 'image', src: 'images/Estudio_3.png' }
+        { type: 'image', src: 'images/Estudio_1.jpg', alt: 'Estudio con jacuzzi XXL Naujarás Sevilla' },
+        { type: 'image', src: 'images/Estudio_2.jpg', alt: 'Zona de descanso del Estudio Naujarás Sevilla' },
+        { type: 'image', src: 'images/Estudio_3.jpg', alt: 'Detalle del Estudio con jacuzzi XXL en Sevilla' }
     ],
     habitacion: [
         { type: '3d-tour', src: 'https://my.matterport.com/show/?m=tTPuVY8puvu&ss=25&sr=-2.88,-.49' },
@@ -573,8 +573,8 @@ const GALLERY = {
         { type: 'local-video', src: 'https://bookingjlfinal.vercel.app/videos/habitacion2.mp4' },
         { type: 'local-video', src: 'https://bookingjlfinal.vercel.app/videos/habitacion3.mp4' },
         { type: 'local-video', src: 'https://bookingjlfinal.vercel.app/videos/habitacion4.mp4' },
-        { type: 'image', src: 'images/Habitacion_1.png' },
-        { type: 'image', src: 'images/Habitacion_2.png' }
+        { type: 'image', src: 'images/Habitacion_1.jpg', alt: 'Habitación con jacuzzi XXL Naujarás Sevilla' },
+        { type: 'image', src: 'images/Habitacion_2.jpg', alt: 'Detalle de la Habitación romántica Naujarás Sevilla' }
     ]
 };
 
@@ -615,11 +615,12 @@ function renderGallery(roomKey) {
                 </div>
             `;
         }
-        // Fallback for Github Pages root folder uploads
-        const fallbackFilename = item.src.split('/').pop();
+        // Fallback seguro a la versión PNG original si el JPG aún no estuviera subido
+        const pngFallback = item.src.replace(/\.jpg$/i, '.png');
+        const altText = item.alt || 'Naujarás Sevilla - Estancias con jacuzzi XXL';
         return `
             <div class="gallery-item" onclick="openImage(this.querySelector('img').src)">
-                <img src="${item.src}" alt="Naujarás Sevilla" loading="lazy" onerror="if(!this.dataset.tried){this.dataset.tried='true'; this.src='${fallbackFilename}';} else {this.src='https://via.placeholder.com/400x300?text=Naujaras';}">
+                <img src="${item.src}" alt="${altText}" loading="lazy" decoding="async" onerror="if(!this.dataset.tried){this.dataset.tried='true'; this.src='${pngFallback}';} else {this.src='https://via.placeholder.com/400x300?text=Naujaras';}">
             </div>
         `;
     }).join('');

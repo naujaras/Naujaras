@@ -1,0 +1,822 @@
+[
+  {
+    "sha": "db2653bd0b7538950040a12df37a22982d4267c0",
+    "node_id": "C_kwDORbX5QdoAKGRiMjY1M2JkMGI3NTM4OTUwMDQwYTEyZGYzN2EyMjk4MmQ0MjY3YzA",
+    "commit": {
+      "author": {
+        "name": "naujaras",
+        "email": "gestionchatbotnaujaras@gmail.com",
+        "date": "2026-07-21T21:21:14Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-07-21T21:21:14Z"
+      },
+      "message": "Add files via upload",
+      "tree": {
+        "sha": "a28869adbb5f296d1a2f06c68efb7b82a451a2e0",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/git/trees/a28869adbb5f296d1a2f06c68efb7b82a451a2e0"
+      },
+      "url": "https://api.github.com/repos/naujaras/Naujaras/git/commits/db2653bd0b7538950040a12df37a22982d4267c0",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqX+LKCRC1aQ7uu5UhlAAA+fQQAHgJVa8C49ssS+hZ8l8JVvEy\nRb/3I/02V7TiKkGXUt2LtJJPgGFUf7nUiGHj5FT9N6bLL8f5r8WRkpgBW8YThCGf\nBIzzxMNjKKYC67JZm+PMMK5dg+lJyfasPizkWBsqxGuqZIBMXNG+XkLpmD6dY+iB\nWjX8jT6QfP26ozmywAMfXBNUzFCgA1g3CdaPyiyRQXQdroo/1kiN+Yner63QCtHT\n/msGd67QTH6fwLnmu9HN15XXrpaZtMWUakM8z3JL6r1lMLi5lDGp2qib3TdACYuq\npZYS7wfwbP0BzZSczYhq+Z0rZBbyjBUd3fmv2Ue+N25zItXaKRrN+014dbjEvuV+\nY2BRdc4H0P41bPspWBivDpVZexWuR+RIw671HvRAPRwM3rdJL4NtNe8+LgTPhFYB\n7wkq7kEVnluz8grhZ+MzyBKoOATtmIehwCZS0dfDT+TssBCSMnFuHzdCtdD94eLH\neeceZVniBD79Nii4nuIOrOD6zoFno0CON4i3eZD8f6GW1pG7qlqcQpftTgAGDndo\naXey7D0TdaaSX7ImaSvo2GXoJVnzqTa7uhHoXFI73952K0eU7KiEbJohD/JrLFga\nrmuS5vqt2OxH8eHLhnA1swK2voye0mKRExu83b2y8BrPcdXXWwXu4tIjz1D6wwc/\n1SjqzwMKc7lZEh0Q+4TV\n=uHa4\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree a28869adbb5f296d1a2f06c68efb7b82a451a2e0\nparent 4870fad615dacb167d5b91688fc091b8ee4cf0ee\nauthor naujaras <gestionchatbotnaujaras@gmail.com> 1784668874 +0200\ncommitter GitHub <noreply@github.com> 1784668874 +0200\n\nAdd files via upload",
+        "verified_at": "2026-07-21T21:21:15Z"
+      }
+    },
+    "url": "https://api.github.com/repos/naujaras/Naujaras/commits/db2653bd0b7538950040a12df37a22982d4267c0",
+    "html_url": "https://github.com/naujaras/Naujaras/commit/db2653bd0b7538950040a12df37a22982d4267c0",
+    "comments_url": "https://api.github.com/repos/naujaras/Naujaras/commits/db2653bd0b7538950040a12df37a22982d4267c0/comments",
+    "author": {
+      "login": "naujaras",
+      "id": 264695499,
+      "node_id": "U_kgDOD8buyw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/264695499?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/naujaras",
+      "html_url": "https://github.com/naujaras",
+      "followers_url": "https://api.github.com/users/naujaras/followers",
+      "following_url": "https://api.github.com/users/naujaras/following{/other_user}",
+      "gists_url": "https://api.github.com/users/naujaras/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/naujaras/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/naujaras/subscriptions",
+      "organizations_url": "https://api.github.com/users/naujaras/orgs",
+      "repos_url": "https://api.github.com/users/naujaras/repos",
+      "events_url": "https://api.github.com/users/naujaras/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/naujaras/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4870fad615dacb167d5b91688fc091b8ee4cf0ee",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/commits/4870fad615dacb167d5b91688fc091b8ee4cf0ee",
+        "html_url": "https://github.com/naujaras/Naujaras/commit/4870fad615dacb167d5b91688fc091b8ee4cf0ee"
+      }
+    ]
+  },
+  {
+    "sha": "3e69d4b9738da045cb842eeb2ca2f018e801c314",
+    "node_id": "C_kwDORbX5QdoAKDNlNjlkNGI5NzM4ZGEwNDVjYjg0MmVlYjJjYTJmMDE4ZTgwMWMzMTQ",
+    "commit": {
+      "author": {
+        "name": "naujaras",
+        "email": "gestionchatbotnaujaras@gmail.com",
+        "date": "2026-07-21T19:47:41Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-07-21T19:47:41Z"
+      },
+      "message": "Add files via upload",
+      "tree": {
+        "sha": "a2f9c1de2d75a2cb0380f1b9b2f9c8eeb6775308",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/git/trees/a2f9c1de2d75a2cb0380f1b9b2f9c8eeb6775308"
+      },
+      "url": "https://api.github.com/repos/naujaras/Naujaras/git/commits/3e69d4b9738da045cb842eeb2ca2f018e801c314",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqX8zeCRC1aQ7uu5UhlAAA8CgQAA7G665lxREeTMxsuhP4AORe\nz/FbszxGhpKaLD2pRt02pjy0ZmJKMJKNIrBv/jkO7Pb7vPreCs7skVJ0SWznxetq\nai/QcQJbk/zs5qJdyx2MOdstq8jvYImEo47Nk4NOrv+8fohB01lT+Tb691i6JzRP\n7zeioCNn/pCe0i5jNuRfac65JNt+9Z0phd/eGxk9UzpLxMpDFl0BeagC1X1PBJgp\n/SzYAiMvoDE2ercbwdKLogjTNRvIXkszhv1dGfPtibCg0NvB53SZZ6M/a33FoP/w\nqQ4YeubZ5x1gEbPdpKYG4x5LNB5jdMS9IJvDKXTL9XlaGPcvb5gHUkrk0u+v1p+0\nYLLcozFCnSBnG3F/s28j0G46C2Fg3E6YNarPpiPTE7TDKOj3z6dXR/IFzFcGC6gq\nQoyC+GDaNEMT/chtv+T4vuEl5YIRhCUbL8KTUcVmLPVWetKYoMloKjzWDr9KAsey\nv/QIWnwdwCKY3n+9zvPl8waRqHXVVZniCDf0jz231Ca8sRFDUioIxKaQpIZkql0Z\nejnybTAg3HuVkcxW6N/DOmXRJ5AApLMTDi+vcGhA8RhCmgqhpNO+WGcfTDxOwaw4\n3OKUCbk7EWgfp9kYkIqXEYhhm1HLqLXrWukfnICpn+jxfWrjhXCQ5lklxU8pvFI4\nsGewHF7MjJBb18eckn14\n=emH3\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree a2f9c1de2d75a2cb0380f1b9b2f9c8eeb6775308\nparent 88a8b96a672f5ac1e65b2b880259e46bdffcee91\nauthor naujaras <gestionchatbotnaujaras@gmail.com> 1784663261 +0200\ncommitter GitHub <noreply@github.com> 1784663261 +0200\n\nAdd files via upload",
+        "verified_at": "2026-07-21T19:47:43Z"
+      }
+    },
+    "url": "https://api.github.com/repos/naujaras/Naujaras/commits/3e69d4b9738da045cb842eeb2ca2f018e801c314",
+    "html_url": "https://github.com/naujaras/Naujaras/commit/3e69d4b9738da045cb842eeb2ca2f018e801c314",
+    "comments_url": "https://api.github.com/repos/naujaras/Naujaras/commits/3e69d4b9738da045cb842eeb2ca2f018e801c314/comments",
+    "author": {
+      "login": "naujaras",
+      "id": 264695499,
+      "node_id": "U_kgDOD8buyw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/264695499?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/naujaras",
+      "html_url": "https://github.com/naujaras",
+      "followers_url": "https://api.github.com/users/naujaras/followers",
+      "following_url": "https://api.github.com/users/naujaras/following{/other_user}",
+      "gists_url": "https://api.github.com/users/naujaras/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/naujaras/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/naujaras/subscriptions",
+      "organizations_url": "https://api.github.com/users/naujaras/orgs",
+      "repos_url": "https://api.github.com/users/naujaras/repos",
+      "events_url": "https://api.github.com/users/naujaras/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/naujaras/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "88a8b96a672f5ac1e65b2b880259e46bdffcee91",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/commits/88a8b96a672f5ac1e65b2b880259e46bdffcee91",
+        "html_url": "https://github.com/naujaras/Naujaras/commit/88a8b96a672f5ac1e65b2b880259e46bdffcee91"
+      }
+    ]
+  },
+  {
+    "sha": "88a8b96a672f5ac1e65b2b880259e46bdffcee91",
+    "node_id": "C_kwDORbX5QdoAKDg4YThiOTZhNjcyZjVhYzFlNjViMmI4ODAyNTllNDZiZGZmY2VlOTE",
+    "commit": {
+      "author": {
+        "name": "naujaras",
+        "email": "gestionchatbotnaujaras@gmail.com",
+        "date": "2026-07-21T19:39:45Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-07-21T19:39:45Z"
+      },
+      "message": "Add files via upload",
+      "tree": {
+        "sha": "0b60f5d3ce83cc68582d9d7f9e4d31e31662fb3f",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/git/trees/0b60f5d3ce83cc68582d9d7f9e4d31e31662fb3f"
+      },
+      "url": "https://api.github.com/repos/naujaras/Naujaras/git/commits/88a8b96a672f5ac1e65b2b880259e46bdffcee91",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqX8sBCRC1aQ7uu5UhlAAAdPwQAAUk0CBBslq/sNVUK6bBPgek\nYS9DXdq2Haf/6LZA7EpPFYmkmKKAL3jYgpGzCu9r6dH2dIFCpqBJMV0xbX6hONm0\nRc1K9t7fkQTwowTtCuW7RONv7E3+lwSz8tX+4f5SQYW5fx+B5QzkgMnAYOFyqKxN\nCq+xDvJBS65Gjvo6Lf9BH6R9WSNiXs/DnnbPiZHF1idWa7Itd21YpxeJXlNa/lFI\nJUY+YVgQ49ko0LytCnifEn+/sb55ICgjLxZ4T9fg2Ugcs3hxhR8Xng2L4JeLtNz3\nFU3fyDr5ACKv6KxLEC0ltObXMML7XQm9vLr4GCYY4Fd3hcoACj7vhtkOdRYfMTVW\n7RMgBr4K25QFdgMJX28laIy14fn6C4jFwpL/JtjzvkzDWcyrYKsDpp+tapbtKhYK\nRSuhKrypT7SmIfCzsv9osjKGiGMYqw2ZWt3QiozCCGYbqNK35Ca7gI1YBmnpjMhQ\nUNTKgYx/M8rkkMYQpIApHwY0yMwdeRcKnjOCqsNdViuIxeB4l4tYTiidI7oB0PFa\nrV93c3LEIHAVVdFHXuf+7aYC5UD8H9p5tWih58bM7hrWuUyJvf3RtpeN99ApbIze\nqS7jY4gjkpBf+mVPrPDeolHuz3D2wx8kzzyEnP+8GOuEQtyD+Z9S9NVckE8TCioj\nTOErlsZU4AM/ok4qlTXy\n=jyV2\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 0b60f5d3ce83cc68582d9d7f9e4d31e31662fb3f\nparent 40ebfa1c366c24811a59e8e6c6e5efbff423597d\nauthor naujaras <gestionchatbotnaujaras@gmail.com> 1784662785 +0200\ncommitter GitHub <noreply@github.com> 1784662785 +0200\n\nAdd files via upload",
+        "verified_at": "2026-07-21T19:39:46Z"
+      }
+    },
+    "url": "https://api.github.com/repos/naujaras/Naujaras/commits/88a8b96a672f5ac1e65b2b880259e46bdffcee91",
+    "html_url": "https://github.com/naujaras/Naujaras/commit/88a8b96a672f5ac1e65b2b880259e46bdffcee91",
+    "comments_url": "https://api.github.com/repos/naujaras/Naujaras/commits/88a8b96a672f5ac1e65b2b880259e46bdffcee91/comments",
+    "author": {
+      "login": "naujaras",
+      "id": 264695499,
+      "node_id": "U_kgDOD8buyw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/264695499?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/naujaras",
+      "html_url": "https://github.com/naujaras",
+      "followers_url": "https://api.github.com/users/naujaras/followers",
+      "following_url": "https://api.github.com/users/naujaras/following{/other_user}",
+      "gists_url": "https://api.github.com/users/naujaras/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/naujaras/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/naujaras/subscriptions",
+      "organizations_url": "https://api.github.com/users/naujaras/orgs",
+      "repos_url": "https://api.github.com/users/naujaras/repos",
+      "events_url": "https://api.github.com/users/naujaras/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/naujaras/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "40ebfa1c366c24811a59e8e6c6e5efbff423597d",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/commits/40ebfa1c366c24811a59e8e6c6e5efbff423597d",
+        "html_url": "https://github.com/naujaras/Naujaras/commit/40ebfa1c366c24811a59e8e6c6e5efbff423597d"
+      }
+    ]
+  },
+  {
+    "sha": "49cdd7207e46b93485f242a68c3b211c2de49a31",
+    "node_id": "C_kwDORbX5QdoAKDQ5Y2RkNzIwN2U0NmI5MzQ4NWYyNDJhNjhjM2IyMTFjMmRlNDlhMzE",
+    "commit": {
+      "author": {
+        "name": "naujaras",
+        "email": "gestionchatbotnaujaras@gmail.com",
+        "date": "2026-07-21T19:29:22Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-07-21T19:29:22Z"
+      },
+      "message": "Add files via upload",
+      "tree": {
+        "sha": "9f82e295f2ac8f7a1ecf6ffce6258cac73656f20",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/git/trees/9f82e295f2ac8f7a1ecf6ffce6258cac73656f20"
+      },
+      "url": "https://api.github.com/repos/naujaras/Naujaras/git/commits/49cdd7207e46b93485f242a68c3b211c2de49a31",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqX8iSCRC1aQ7uu5UhlAAAAhAQAJ1sQnjmybI2gBrae/YZZV3w\nen/NpAd4dgIe958YgrAlasdkpYko8TY5NuQEbHIJB/p1Hke4jUCKUPExp4hSVuLM\niMUaQhRAgS1WmeZ2OEQfM77/tbed5+jzIdbYoMOIrUX+B5Ay/+nb8ABqb5kiY5Ei\nApj/xTopm5KY53DdnGBJ8cJfQex77XC4dpXE4g8TUcObQkcGfzo6Zt5O6tW+2znp\n7qX0v+EYm8vpgLvLBCy9aXAO8nauvgmSlKmw6FxKIc0c/E4zBa0slr64o0tEdHdS\nkl56rANO3DehBegvBZPWK7JAp/JConscSv+WjGGxbrNzTYvd/KYFvOmsIe5oE7F5\ndRhM5U5tJQs0lB98l+v5GqKeykmU0v0VaCqk1uA6kAlPCGzLbCyCVQXiGX1n7gpw\njhV4iG4DGAf4CQEbFzXAKEq2C84exAPdLiW0YRNdqzdC2AG67phGLRc9XDYVQh5R\ngEt6G2JfH/ENUXGgrmJMBt29kqvCtKgLnB5x5ptfUS11jet7DzxVUYNBBiXrHInL\nkR2M4zEs25kXtvMpqWA0wABUAwmBTsTwxleFb0eS9ddIuy/tNg6bfd1WMGtxGtTQ\n+plX5qzlxrdFG4wu9MN6opvaawXbsxUYVPBSy++c49Bu6AAewEUpySEYFhg20NhC\nFHfgonTZ1i1PrfLvSAwk\n=nZC+\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 9f82e295f2ac8f7a1ecf6ffce6258cac73656f20\nparent eea228877820a6e22244d89c8e9650775de26182\nauthor naujaras <gestionchatbotnaujaras@gmail.com> 1784662162 +0200\ncommitter GitHub <noreply@github.com> 1784662162 +0200\n\nAdd files via upload",
+        "verified_at": "2026-07-21T19:29:23Z"
+      }
+    },
+    "url": "https://api.github.com/repos/naujaras/Naujaras/commits/49cdd7207e46b93485f242a68c3b211c2de49a31",
+    "html_url": "https://github.com/naujaras/Naujaras/commit/49cdd7207e46b93485f242a68c3b211c2de49a31",
+    "comments_url": "https://api.github.com/repos/naujaras/Naujaras/commits/49cdd7207e46b93485f242a68c3b211c2de49a31/comments",
+    "author": {
+      "login": "naujaras",
+      "id": 264695499,
+      "node_id": "U_kgDOD8buyw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/264695499?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/naujaras",
+      "html_url": "https://github.com/naujaras",
+      "followers_url": "https://api.github.com/users/naujaras/followers",
+      "following_url": "https://api.github.com/users/naujaras/following{/other_user}",
+      "gists_url": "https://api.github.com/users/naujaras/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/naujaras/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/naujaras/subscriptions",
+      "organizations_url": "https://api.github.com/users/naujaras/orgs",
+      "repos_url": "https://api.github.com/users/naujaras/repos",
+      "events_url": "https://api.github.com/users/naujaras/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/naujaras/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "eea228877820a6e22244d89c8e9650775de26182",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/commits/eea228877820a6e22244d89c8e9650775de26182",
+        "html_url": "https://github.com/naujaras/Naujaras/commit/eea228877820a6e22244d89c8e9650775de26182"
+      }
+    ]
+  },
+  {
+    "sha": "72a41948242b10b53bae5ab5aa2a235b6f61629b",
+    "node_id": "C_kwDORbX5QdoAKDcyYTQxOTQ4MjQyYjEwYjUzYmFlNWFiNWFhMmEyMzViNmY2MTYyOWI",
+    "commit": {
+      "author": {
+        "name": "naujaras",
+        "email": "gestionchatbotnaujaras@gmail.com",
+        "date": "2026-07-21T19:21:11Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-07-21T19:21:11Z"
+      },
+      "message": "Add files via upload",
+      "tree": {
+        "sha": "053812b3e6cc50298475d4eb04aabe2f95f1509b",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/git/trees/053812b3e6cc50298475d4eb04aabe2f95f1509b"
+      },
+      "url": "https://api.github.com/repos/naujaras/Naujaras/git/commits/72a41948242b10b53bae5ab5aa2a235b6f61629b",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqX8aoCRC1aQ7uu5UhlAAAKgAQAEhFtMLp77Upmi0wJ8ucH18i\n4wwzMruxDB8XgRkdX/CddEms3QdOQxlhp3r6GaHJ+YRhvMrDj+Oa2stuHn/Acoci\nF3ubQENKv67/KDbM9+6coCRveMcnpCQo/txbHFe4BmNUTz6MlDDwbVU9Nu/qqzcr\nJjbv8S2SSbHKkbk+OjNF1ezW3wAlRrLR/TmunneCCW8b3BdKdzj98VEK1DJljAtZ\naXXNB00sbtlkkKkVc3ZrVxscu/VnS7RCsVepI2Oziu73wh3XVNIeUl6NK6Amly2e\nJc0ZYDNKQ4ifNRizXQGTEJCLzOyIIdMeUkt9iwJ102Ve2/gQZvLs+nqJpnSY8QhO\nF2hmfipoLAufvudcVz2Vy686of9w78+ticCzG1m6L7vBG42NptY3itmhVOCSNmqS\nTsM+4/2bff95zze2q/Fn3ADkxb5PoxIMNOaqBbpuLsNTV3ap+VmNr8WZR2J7PRfz\n1CmsbMt8sLPzeItj9dYYH6XH0RUAnDUREUCTX2NkPGxtn+oovv+f2hi+mXNjvNtl\n3N1wq9uX8Hwfm9jKZlFYy7/gyf11kKvXziGMMYaXki4hcGiq1fkB3iDa4T+DNeu2\n8pjseZlvU5fMd1UJ0/HrX5TUAOPDqkX3jRAnbizL6dLuUziUzmMAAGMUyQ1EcLPo\nXqY0c3CW8oEe/tRbZhNb\n=bm8n\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 053812b3e6cc50298475d4eb04aabe2f95f1509b\nparent 15b056426fd1fa33416b132fb9840b8c91b111c9\nauthor naujaras <gestionchatbotnaujaras@gmail.com> 1784661671 +0200\ncommitter GitHub <noreply@github.com> 1784661671 +0200\n\nAdd files via upload",
+        "verified_at": "2026-07-21T19:21:13Z"
+      }
+    },
+    "url": "https://api.github.com/repos/naujaras/Naujaras/commits/72a41948242b10b53bae5ab5aa2a235b6f61629b",
+    "html_url": "https://github.com/naujaras/Naujaras/commit/72a41948242b10b53bae5ab5aa2a235b6f61629b",
+    "comments_url": "https://api.github.com/repos/naujaras/Naujaras/commits/72a41948242b10b53bae5ab5aa2a235b6f61629b/comments",
+    "author": {
+      "login": "naujaras",
+      "id": 264695499,
+      "node_id": "U_kgDOD8buyw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/264695499?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/naujaras",
+      "html_url": "https://github.com/naujaras",
+      "followers_url": "https://api.github.com/users/naujaras/followers",
+      "following_url": "https://api.github.com/users/naujaras/following{/other_user}",
+      "gists_url": "https://api.github.com/users/naujaras/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/naujaras/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/naujaras/subscriptions",
+      "organizations_url": "https://api.github.com/users/naujaras/orgs",
+      "repos_url": "https://api.github.com/users/naujaras/repos",
+      "events_url": "https://api.github.com/users/naujaras/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/naujaras/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "15b056426fd1fa33416b132fb9840b8c91b111c9",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/commits/15b056426fd1fa33416b132fb9840b8c91b111c9",
+        "html_url": "https://github.com/naujaras/Naujaras/commit/15b056426fd1fa33416b132fb9840b8c91b111c9"
+      }
+    ]
+  },
+  {
+    "sha": "15b056426fd1fa33416b132fb9840b8c91b111c9",
+    "node_id": "C_kwDORbX5QdoAKDE1YjA1NjQyNmZkMWZhMzM0MTZiMTMyZmI5ODQwYjhjOTFiMTExYzk",
+    "commit": {
+      "author": {
+        "name": "naujaras",
+        "email": "gestionchatbotnaujaras@gmail.com",
+        "date": "2026-06-29T14:05:40Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-06-29T14:05:40Z"
+      },
+      "message": "Add files via upload",
+      "tree": {
+        "sha": "eb23317edc95d29f0856be652b890a24b2f8ca44",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/git/trees/eb23317edc95d29f0856be652b890a24b2f8ca44"
+      },
+      "url": "https://api.github.com/repos/naujaras/Naujaras/git/commits/15b056426fd1fa33416b132fb9840b8c91b111c9",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqQnu1CRC1aQ7uu5UhlAAAduIQAH93Ok1Mx3rKQIB9rzCBPzOh\nKAQEZ1quaMdtoJWKCoGqgVpa1XSBmUzeuse5ZvOP4412zJS0HNSLYzLrBMVKxw1Y\nBO+nEV0Cmai4VTW+F4BZFX5xKOmsa3WfK5BtS0ZnsmZhcfwTdyIy7P0HwcF4dW9r\nKq/jAnu4Rctp0HQzG9lZb8cNYoxAOvYSXs7VKtj3HP5s6v0YODFgCOSCLDJpTTY6\nSTTA14+A+8rZF5UjBZwKW1iBqIjw/c9MzQFTbY6DllySXjeTnAbJ/g7ihey05k2F\nE4HxEdJcxbk392ZXjKlxyneDNttpgWLeatZQPcKDrO4aFWjjtkr0H/17lxnVHblF\nbK4c2yl/z8hJ8K6LDMn1qCym4083C6cKNulPdtJzMMOBcb7PEV76RMmyRm9zfjcv\nQ1KRQB6fiSd71xkXozXbt0q5gFMY3KvBJzRjxRY8ZxywaU3g6mQdU+nhYe7W+BHd\nh2IgC90+MMqRM1gQ+byR7zqM3BVTQmlUO4e3C381DU5G8wBl/zUgUmc8ZvlyPCPt\nZD73DCLxlxkoqWKEQaWsdOLQC8XG3uv/cAUNKT+eEqT3XXeKCQywTcutcEDx/tN8\nq2qezOIzudqXYqYKG+8lfLU8uOfj+KzHVKAl8T0U9EtF2pFirE1irUrYmdOQPw4R\nhwWDcGzyR+Z/G/+KcrjA\n=awJ7\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree eb23317edc95d29f0856be652b890a24b2f8ca44\nparent 8210b6f4341fae729102500dec1db8883f5d13cc\nauthor naujaras <gestionchatbotnaujaras@gmail.com> 1782741940 +0200\ncommitter GitHub <noreply@github.com> 1782741940 +0200\n\nAdd files via upload",
+        "verified_at": "2026-06-29T14:05:41Z"
+      }
+    },
+    "url": "https://api.github.com/repos/naujaras/Naujaras/commits/15b056426fd1fa33416b132fb9840b8c91b111c9",
+    "html_url": "https://github.com/naujaras/Naujaras/commit/15b056426fd1fa33416b132fb9840b8c91b111c9",
+    "comments_url": "https://api.github.com/repos/naujaras/Naujaras/commits/15b056426fd1fa33416b132fb9840b8c91b111c9/comments",
+    "author": {
+      "login": "naujaras",
+      "id": 264695499,
+      "node_id": "U_kgDOD8buyw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/264695499?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/naujaras",
+      "html_url": "https://github.com/naujaras",
+      "followers_url": "https://api.github.com/users/naujaras/followers",
+      "following_url": "https://api.github.com/users/naujaras/following{/other_user}",
+      "gists_url": "https://api.github.com/users/naujaras/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/naujaras/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/naujaras/subscriptions",
+      "organizations_url": "https://api.github.com/users/naujaras/orgs",
+      "repos_url": "https://api.github.com/users/naujaras/repos",
+      "events_url": "https://api.github.com/users/naujaras/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/naujaras/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "8210b6f4341fae729102500dec1db8883f5d13cc",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/commits/8210b6f4341fae729102500dec1db8883f5d13cc",
+        "html_url": "https://github.com/naujaras/Naujaras/commit/8210b6f4341fae729102500dec1db8883f5d13cc"
+      }
+    ]
+  },
+  {
+    "sha": "8210b6f4341fae729102500dec1db8883f5d13cc",
+    "node_id": "C_kwDORbX5QdoAKDgyMTBiNmY0MzQxZmFlNzI5MTAyNTAwZGVjMWRiODg4M2Y1ZDEzY2M",
+    "commit": {
+      "author": {
+        "name": "naujaras",
+        "email": "gestionchatbotnaujaras@gmail.com",
+        "date": "2026-05-31T12:14:15Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-05-31T12:14:15Z"
+      },
+      "message": "Add files via upload",
+      "tree": {
+        "sha": "afe4fc9bd982fdcc52577c82948f83b7f774dcb1",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/git/trees/afe4fc9bd982fdcc52577c82948f83b7f774dcb1"
+      },
+      "url": "https://api.github.com/repos/naujaras/Naujaras/git/commits/8210b6f4341fae729102500dec1db8883f5d13cc",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqHCYYCRC1aQ7uu5UhlAAAQYIQAE3mpStFyuxa3isfchR0WpT/\n+sf46TICiZViQjAye4eamr1MCj+G/8BLGGTXk9ATQOY0TWjvhDfZqSKlAhG4+8mJ\n9i+aBiOyojn4dbsKBoEy4rIYc1Rywb7odRVHksEvMdN0r43MMXpPLHBQ+JFLUeex\nXC2WjXX7OGDIurBeM1QUo3ceMZ/OMnaEvJHbVy+yAp03FSNtVZUpNcSCYspHIq9m\ngk4dq4tPgu7CYmCY7ySQww8vlE26U7s+msEWzX6ipkFFfYany42ei3PW6s7CN+Sw\n6q8dZdoA8h/eWFHirwYeOx8JuYF4O086xETUNR3Puvn6oymAXeO7bwznmHrcYRBz\nDulZjyAG5pQ8QRG0UrgYh9u2WfuQrw3Hs4GYbyVPNDDPgYX/+hcFPlE3uL2/lJJy\n2LTFp32Fl7DOQr/1EtLcidpM4yZkONQBkijuP4kF8qjlSyXn8mnUR2bONoCc4L7N\ns7+wcyqnRYN3CmDM5O3POLyHcAa4V2YkiBpnPUxA2ILkr0+j4htKZmLfbfsdleJo\nMPrqmQrF1+QxjmL0e4m9cjuajkwNtENvQXhMP/JH0OleYdf3YS91O8QKvMs0nEqk\nOu84ixce8wxchB1jr9IAsofjK8/auF1eBGfGnD/Dg4z4+mMpFniNCSpcuubMls31\nWj0Wgw4r5K3DzxAI+sRa\n=EUYT\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree afe4fc9bd982fdcc52577c82948f83b7f774dcb1\nparent 86f42eea310614fac821588bb25bb9b91c62be00\nauthor naujaras <gestionchatbotnaujaras@gmail.com> 1780229655 +0200\ncommitter GitHub <noreply@github.com> 1780229655 +0200\n\nAdd files via upload",
+        "verified_at": "2026-05-31T12:14:16Z"
+      }
+    },
+    "url": "https://api.github.com/repos/naujaras/Naujaras/commits/8210b6f4341fae729102500dec1db8883f5d13cc",
+    "html_url": "https://github.com/naujaras/Naujaras/commit/8210b6f4341fae729102500dec1db8883f5d13cc",
+    "comments_url": "https://api.github.com/repos/naujaras/Naujaras/commits/8210b6f4341fae729102500dec1db8883f5d13cc/comments",
+    "author": {
+      "login": "naujaras",
+      "id": 264695499,
+      "node_id": "U_kgDOD8buyw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/264695499?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/naujaras",
+      "html_url": "https://github.com/naujaras",
+      "followers_url": "https://api.github.com/users/naujaras/followers",
+      "following_url": "https://api.github.com/users/naujaras/following{/other_user}",
+      "gists_url": "https://api.github.com/users/naujaras/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/naujaras/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/naujaras/subscriptions",
+      "organizations_url": "https://api.github.com/users/naujaras/orgs",
+      "repos_url": "https://api.github.com/users/naujaras/repos",
+      "events_url": "https://api.github.com/users/naujaras/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/naujaras/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "86f42eea310614fac821588bb25bb9b91c62be00",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/commits/86f42eea310614fac821588bb25bb9b91c62be00",
+        "html_url": "https://github.com/naujaras/Naujaras/commit/86f42eea310614fac821588bb25bb9b91c62be00"
+      }
+    ]
+  },
+  {
+    "sha": "86f42eea310614fac821588bb25bb9b91c62be00",
+    "node_id": "C_kwDORbX5QdoAKDg2ZjQyZWVhMzEwNjE0ZmFjODIxNTg4YmIyNWJiOWI5MWM2MmJlMDA",
+    "commit": {
+      "author": {
+        "name": "naujaras",
+        "email": "gestionchatbotnaujaras@gmail.com",
+        "date": "2026-05-31T12:07:15Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-05-31T12:07:15Z"
+      },
+      "message": "Add files via upload",
+      "tree": {
+        "sha": "f22c4d65d3320a9393ef53312baf1f23765a1411",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/git/trees/f22c4d65d3320a9393ef53312baf1f23765a1411"
+      },
+      "url": "https://api.github.com/repos/naujaras/Naujaras/git/commits/86f42eea310614fac821588bb25bb9b91c62be00",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqHCRzCRC1aQ7uu5UhlAAA41AQAERbG3wXSuZJu/jZJv/1akiV\nvwU/sP/sWVN9n6NoHmTPDzH71V0hPI8gtqn85urliJzRGQYBseu5B7BBG4jWnI4Y\nZKEuQk9jEq8s34FZaE07sJkbS5zXiPLjTEBf8kT6o/JV4JT//jK6CYFENjjgXg6v\nG1SZKzW1FXJIFBl26WpR5j2IPZB6ooxwjDlCp0OQYjeG+d3I45iFjHr6Gyh7TAAl\no9PNvm0OCo9++WmIfDr+uXHMuT+Hmkb2whAhNWDLCm4pnsTNGzP8yOCvwkQliEem\n0jCbY2kONHLz3AnsFIBXoJw+Kja0YATCqFsp0pmc+kgnAHAWN21K9o+9sfjQqH05\nxU00WDf8C/tZFrijUqOWyjxAdTzwKrMaE1ZX3jx75kzczj55B0edEmSCupR+Z7tX\ndC5zPYcp8raB5y2WuPMY7p4o+SQamjN5b1+UKPFgdWvZyHfx6WlUXOUxkm0rJokN\nXPNj6eZntWn7bkPql41xFkalyySlXrW8tndgfTHRB1nyVrVQRZhVhqkUd6UHLmBv\n1W8Nc35PwQy0vlq1jjNB2ykRwTQkGF4ulrmEyaB8M0NhZIWNfEVTruvCgZcPhuT0\nsIhghXLuJS8eqNvdlTkdzVef6iJimbikaaJMBlm4IG0eWLwQmTyoLFq38EbLvUP2\n4nD/897ioXtLRtUpiYKx\n=5+sD\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree f22c4d65d3320a9393ef53312baf1f23765a1411\nparent d71dbe6950b071d87e5954efa6b56b52919885a6\nauthor naujaras <gestionchatbotnaujaras@gmail.com> 1780229235 +0200\ncommitter GitHub <noreply@github.com> 1780229235 +0200\n\nAdd files via upload",
+        "verified_at": "2026-05-31T12:07:16Z"
+      }
+    },
+    "url": "https://api.github.com/repos/naujaras/Naujaras/commits/86f42eea310614fac821588bb25bb9b91c62be00",
+    "html_url": "https://github.com/naujaras/Naujaras/commit/86f42eea310614fac821588bb25bb9b91c62be00",
+    "comments_url": "https://api.github.com/repos/naujaras/Naujaras/commits/86f42eea310614fac821588bb25bb9b91c62be00/comments",
+    "author": {
+      "login": "naujaras",
+      "id": 264695499,
+      "node_id": "U_kgDOD8buyw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/264695499?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/naujaras",
+      "html_url": "https://github.com/naujaras",
+      "followers_url": "https://api.github.com/users/naujaras/followers",
+      "following_url": "https://api.github.com/users/naujaras/following{/other_user}",
+      "gists_url": "https://api.github.com/users/naujaras/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/naujaras/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/naujaras/subscriptions",
+      "organizations_url": "https://api.github.com/users/naujaras/orgs",
+      "repos_url": "https://api.github.com/users/naujaras/repos",
+      "events_url": "https://api.github.com/users/naujaras/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/naujaras/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d71dbe6950b071d87e5954efa6b56b52919885a6",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/commits/d71dbe6950b071d87e5954efa6b56b52919885a6",
+        "html_url": "https://github.com/naujaras/Naujaras/commit/d71dbe6950b071d87e5954efa6b56b52919885a6"
+      }
+    ]
+  },
+  {
+    "sha": "d71dbe6950b071d87e5954efa6b56b52919885a6",
+    "node_id": "C_kwDORbX5QdoAKGQ3MWRiZTY5NTBiMDcxZDg3ZTU5NTRlZmE2YjU2YjUyOTE5ODg1YTY",
+    "commit": {
+      "author": {
+        "name": "naujaras",
+        "email": "gestionchatbotnaujaras@gmail.com",
+        "date": "2026-05-31T12:04:18Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-05-31T12:04:18Z"
+      },
+      "message": "Add files via upload",
+      "tree": {
+        "sha": "052d1c0aeed7854d6a3e0e356b00419398409d8e",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/git/trees/052d1c0aeed7854d6a3e0e356b00419398409d8e"
+      },
+      "url": "https://api.github.com/repos/naujaras/Naujaras/git/commits/d71dbe6950b071d87e5954efa6b56b52919885a6",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqHCPCCRC1aQ7uu5UhlAAAUYgQADPHRqzm7W+UQwOIb+/7tF7H\nJoIv+69RuZHwftj/Qq8LhfcUY54TTsT4d5SJH4KKVF9Mp/STfT5xkY15eHkCxAJv\nbjI3wBUm1hFGH0RjB5r20WKPLiVVGFr/RMK0kcVJk6TXvchSVS6NE6wR3sr8HcN0\nrUfWqtHA+CDIglYItizs/d3Z+BTd14tEdstBjDxTNZHJ+rqkRenJRJSFE6RicaW7\n+tMEaOxgTr9afTyZnQrtrD1CBvrPsEFYhLFexNwrW2TNTPzFAMlG7J831NZYz2z7\n2uOKx8nYFiiCCOMupHnmvH6fg3cmNEjVJgxaEDoCKjHd41gfna+9yr/6NNFDDl0P\nj34p5te7eP71WfnvDvtpudR7T+TZ1ZqENHji+n4j3sk4o/DcTpX9VdPJi3M82r0i\nYuiicsASIU/LRE9lisX5Ug/nzIpO8/bJA1jSz7XkcqbgIKrbD5l7luC3ZOVcmjlO\nO2k7d94JQ/MqVl3Vjqf01jXVrdZTVLw8l9mswa10+IGnWvWn5iaKaC+KayYKwwy7\nLT8nGaJWFtS/lyc8YN52b9sxMlt2HRibTH3nsPy6BLyceVS9lFGD0F//gvAJhN1Q\nSOU6mxIyDxMWJcZw3xzjx1LcTE2S3jnnun2OXN//k0UON/8nDYrHwvPw+QhR6wEf\nHaq5NFhK5nAoWhF2sIEc\n=mDyJ\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 052d1c0aeed7854d6a3e0e356b00419398409d8e\nparent 44d5118c2f83ef976c69fd9aebe348dae956d7a1\nauthor naujaras <gestionchatbotnaujaras@gmail.com> 1780229058 +0200\ncommitter GitHub <noreply@github.com> 1780229058 +0200\n\nAdd files via upload",
+        "verified_at": "2026-05-31T12:04:18Z"
+      }
+    },
+    "url": "https://api.github.com/repos/naujaras/Naujaras/commits/d71dbe6950b071d87e5954efa6b56b52919885a6",
+    "html_url": "https://github.com/naujaras/Naujaras/commit/d71dbe6950b071d87e5954efa6b56b52919885a6",
+    "comments_url": "https://api.github.com/repos/naujaras/Naujaras/commits/d71dbe6950b071d87e5954efa6b56b52919885a6/comments",
+    "author": {
+      "login": "naujaras",
+      "id": 264695499,
+      "node_id": "U_kgDOD8buyw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/264695499?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/naujaras",
+      "html_url": "https://github.com/naujaras",
+      "followers_url": "https://api.github.com/users/naujaras/followers",
+      "following_url": "https://api.github.com/users/naujaras/following{/other_user}",
+      "gists_url": "https://api.github.com/users/naujaras/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/naujaras/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/naujaras/subscriptions",
+      "organizations_url": "https://api.github.com/users/naujaras/orgs",
+      "repos_url": "https://api.github.com/users/naujaras/repos",
+      "events_url": "https://api.github.com/users/naujaras/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/naujaras/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "44d5118c2f83ef976c69fd9aebe348dae956d7a1",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/commits/44d5118c2f83ef976c69fd9aebe348dae956d7a1",
+        "html_url": "https://github.com/naujaras/Naujaras/commit/44d5118c2f83ef976c69fd9aebe348dae956d7a1"
+      }
+    ]
+  },
+  {
+    "sha": "44d5118c2f83ef976c69fd9aebe348dae956d7a1",
+    "node_id": "C_kwDORbX5QdoAKDQ0ZDUxMThjMmY4M2VmOTc2YzY5ZmQ5YWViZTM0OGRhZTk1NmQ3YTE",
+    "commit": {
+      "author": {
+        "name": "naujaras",
+        "email": "gestionchatbotnaujaras@gmail.com",
+        "date": "2026-05-31T11:46:47Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-05-31T11:46:47Z"
+      },
+      "message": "Add files via upload",
+      "tree": {
+        "sha": "597fdf266b490054d834f3adeab628ba7a06242e",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/git/trees/597fdf266b490054d834f3adeab628ba7a06242e"
+      },
+      "url": "https://api.github.com/repos/naujaras/Naujaras/git/commits/44d5118c2f83ef976c69fd9aebe348dae956d7a1",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqHB+nCRC1aQ7uu5UhlAAAXtwQALFesC9PQfTLZfqU6P8ZuJYP\nCcoMabLzqTKGesiLKgj8OaWhANoT3cQbZn7wq9X+k50pYtoTtkeMaZ4xcwY5Szs2\nHX7E1Ycnga5yMVmzVM9qGf8/DHkXoJApNuwDx7LJwISg196qPPH5CHprUaiYk0SV\n2M/0i0spSD8AI58Zf0ix/G7kJAriaDHJVzSzR2rAGwG01oc+ZQlQ7wEtS0Wu+HaD\nF5E8BcXIXbuNzRf8HgsSVy0mDM+2JAuYCUb6bHg8KzTazC4lKima0jFbcEOUqHNl\n7uRs87w/RRfDgtd2WrIf/XLoWkbt0guQA20at6jiGnmRzATFx9e5Qe/cwbYUh3X4\nSGwNQZCnrwS5XPHyeRTKTFcl9vmDYMRL42Kf/ti21YkxLMmlkztQBznD/KLi52CA\nWsKtKS8yQ/GwQjrSZ5xb3OhHozMbIan/YnIZD+kgVsXk+kc9ChFfq5dLPWsaVOOC\nWAJqj65NaGC4FY4534iRpnYwwHVPI/9ZmMK/45UjPl7N1eH3UwXkLv7eTstpN7U/\nfraPJAwpO8+6G8vOISjqnbRlewkgn7csCs6sTlsfF1E9mcbXrvbV8R4B4J1Yz6Iy\ny7v6tX7VFu6gGqEagBn+bNwwE1BgJ8otgL9CuVX8enPPYXkrZQiZQox3HAEDxPBI\nUCpgGLtNI2BjmbCTxWS1\n=knfH\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 597fdf266b490054d834f3adeab628ba7a06242e\nparent b393e3fb773bd88e21aedad102810b290565b09d\nauthor naujaras <gestionchatbotnaujaras@gmail.com> 1780228007 +0200\ncommitter GitHub <noreply@github.com> 1780228007 +0200\n\nAdd files via upload",
+        "verified_at": "2026-05-31T11:46:48Z"
+      }
+    },
+    "url": "https://api.github.com/repos/naujaras/Naujaras/commits/44d5118c2f83ef976c69fd9aebe348dae956d7a1",
+    "html_url": "https://github.com/naujaras/Naujaras/commit/44d5118c2f83ef976c69fd9aebe348dae956d7a1",
+    "comments_url": "https://api.github.com/repos/naujaras/Naujaras/commits/44d5118c2f83ef976c69fd9aebe348dae956d7a1/comments",
+    "author": {
+      "login": "naujaras",
+      "id": 264695499,
+      "node_id": "U_kgDOD8buyw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/264695499?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/naujaras",
+      "html_url": "https://github.com/naujaras",
+      "followers_url": "https://api.github.com/users/naujaras/followers",
+      "following_url": "https://api.github.com/users/naujaras/following{/other_user}",
+      "gists_url": "https://api.github.com/users/naujaras/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/naujaras/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/naujaras/subscriptions",
+      "organizations_url": "https://api.github.com/users/naujaras/orgs",
+      "repos_url": "https://api.github.com/users/naujaras/repos",
+      "events_url": "https://api.github.com/users/naujaras/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/naujaras/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b393e3fb773bd88e21aedad102810b290565b09d",
+        "url": "https://api.github.com/repos/naujaras/Naujaras/commits/b393e3fb773bd88e21aedad102810b290565b09d",
+        "html_url": "https://github.com/naujaras/Naujaras/commit/b393e3fb773bd88e21aedad102810b290565b09d"
+      }
+    ]
+  }
+]

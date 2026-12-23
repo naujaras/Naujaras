@@ -1,0 +1,31 @@
+# Reglas de rastreo para buscadores tradicionales y motores de respuesta de IA (GEO)
+# Naujarás Sevilla - https://naujaras.com/
+
+User-agent: *
+Allow: /
+
+# Permitir explícitamente el acceso a rastreadores de asistentes y buscadores de IA
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Mapa del sitio y archivo estructurado para LLMs
+Sitemap: https://www.naujaras.com/sitemap.xml
+Llms-Txt: https://www.naujaras.com/llms.txt
