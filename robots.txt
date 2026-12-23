@@ -28,4 +28,3 @@ Allow: /
 
 # Mapa del sitio y archivo estructurado para LLMs
 Sitemap: https://www.naujaras.com/sitemap.xml
-Llms-Txt: https://www.naujaras.com/llms.txt
