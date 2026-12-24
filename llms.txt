@@ -52,6 +52,8 @@
 - **Tarifas:** Los precios varían según la estancia, el día de la semana y la temporada; se consultan en tiempo real en https://naujaras.com/.
 - **Fianza:** 50 € en efectivo a la llegada, reembolsable íntegramente a la salida tras revisión si no hay desperfectos.
 - **Cambios de fecha:** No se realizan devoluciones por cancelación, pero se permite posponer la estancia acumulando el importe en un Monedero Virtual válido durante 6 meses (100 % del importe con 7 días o más de antelación; 50 % entre 7 días y 48 horas antes; sin cambios con menos de 48 horas).
+- **Disponibilidad y turnos:** En «Disponibilidad» se muestran los turnos libres y reservados. Al pulsar «Reservar» solo aparecen los turnos disponibles; si un turno no aparece es porque ya está reservado (puede probarse otra fecha, otro horario u otra estancia).
+- **Confirmación de reserva:** Tras realizar el pago es necesario firmar el contrato digital. Cuando la reserva está completa y revisada, Naujarás envía la confirmación por WhatsApp; si queda la firma pendiente o no llega confirmación, el cliente puede escribir por WhatsApp al +34 677 222 166.
 - **Normas clave:** No se admiten mascotas, prohibidas fiestas, prohibido fumar en el interior, no se permite cocinar (sí calentar comida o pedir a domicilio), obligatorio presentar DNI/pasaporte/carnet en el check-in y respetar el descanso vecinal (22:00 a 09:00). No hay parking privado, se aparca por las calles de alrededor; el parking público más cercano está a unos 12–15 minutos andando.
 
 ## Enlaces principales
