@@ -5,21 +5,21 @@ const CONFIG = {
     rooms: {
         atico: {
             name: 'Ático Naujarás',
-            desc: 'Suite de lujo con piscina privada (climatizada en invierno) y jacuzzi XXL en terraza, cama de matrimonio y vistas espectaculares. Ideal para escapadas románticas. (Nota: Acceso por ascensor hasta la planta anterior, luego un pequeño tramo de escaleras).',
+            desc: 'Ático exclusivo en 4ª planta (acceso solo por ascensor) con piscina privada de agua caliente en invierno (y temperatura regulada en verano) y jacuzzi XXL en terraza. Ideal para escapadas y celebraciones románticas en pareja.',
             availability: 'Disponibilidad alta entre semana',
             bookingUrl: 'https://bookingjlfinal.vercel.app/?room=atico',
             media: 'images/Atico_1.jpg'
         },
         habitacion: {
             name: 'Habitación Naujarás',
-            desc: 'Nuestra opción más equilibrada. Jacuzzi XXL, ambiente relajante y total privacidad. Equipada con ducha de cabina y acabados premium.',
+            desc: 'Nuestra opción íntima más económica para 2 personas. Jacuzzi XXL, ambiente relajante, climatización frío-calor y total privacidad.',
             availability: 'Disponible la mayoría de fechas',
             bookingUrl: 'https://bookingjlfinal.vercel.app/?room=habitacion',
             media: 'images/Habitacion_1.jpg'
         },
         estudio: {
             name: 'Estudio Naujarás',
-            desc: 'Espacio acogedor con jacuzzi XXL integrado, diseño moderno y luz natural. Equipado con ducha de cabina y todas las comodidades para una estancia íntima.',
+            desc: 'Espacio amplio y acogedor para 2 personas con jacuzzi XXL, sofá chaise longue, diseño moderno y climatización frío-calor.',
             availability: 'Suele agotarse los fines de semana',
             bookingUrl: 'https://bookingjlfinal.vercel.app/?room=estudio',
             media: 'images/Estudio_1.jpg'
@@ -27,8 +27,8 @@ const CONFIG = {
     },
     FAQ: [
         { question: '¿Cómo funciona la fianza?', answer: 'Se entrega en efectivo a la llegada (50 €) y se devuelve a la salida tras revisar la estancia.' },
-        { question: '¿Puedo llevar invitados?', answer: 'No, la capacidad máxima es de 2 personas (salvo extras en Ático día hasta 4 personas).' },
-        { question: '¿Hay parking?', answer: 'No disponemos de parking privado, hay zona azul y parkings públicos cerca.' },
+        { question: '¿Puedo llevar invitados?', answer: 'No, la capacidad máxima es de 2 personas (salvo extras en Ático día hasta 4 personas con suplemento).' },
+        { question: '¿Hay parking?', answer: 'No hay parking privado, se aparca por las calles de alrededor. El parking público más cercano está a unos 12–15 minutos andando.' },
         { question: '¿Se puede fumar?', answer: 'No, está prohibido fumar en todas las instalaciones interiores.' }
     ]
 };

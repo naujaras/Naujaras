@@ -1,33 +1,33 @@
 # Naujarás Sevilla
 
-> Alojamientos turísticos privados en Sevilla especializados en escapadas románticas con jacuzzi XXL y ático con piscina privada climatizada en invierno. Reservas online por turnos de día, noche o día entero.
+> Alojamientos turísticos privados en Sevilla especializados en escapadas y celebraciones románticas en pareja, con jacuzzi XXL privado y ático con piscina privada de agua caliente en invierno. Reservas online por turnos de día, noche o día entero.
 
 ## Información general del negocio
 
 - **Nombre comercial:** Naujarás Sevilla (PORTIALDI S.L.U.)
 - **Dirección:** Calle Pablo de Rojas, 7, 41008 Sevilla, España
-- **Web oficial:** https://naujaras.com/
+- **Web oficial:** https://www.naujaras.com/
 - **Reservas online:** https://bookingjlfinal.vercel.app/
-- **Teléfono / WhatsApp:** +34 677 222 166
+- **WhatsApp (solo mensajes):** +34 677 222 166
 - **Correo electrónico:** naujaras@proton.me
-- **Tipo de alojamiento:** Estancias privadas con jacuzzi XXL en Sevilla (sin recepción 24h; acceso coordinado a la hora reservada).
+- **Tipo de alojamiento:** Estancias privadas para parejas con jacuzzi XXL en Sevilla (sin recepción 24h; acceso coordinado a la hora reservada).
 
 ## Alojamientos disponibles
 
 ### 1. Ático con piscina privada y jacuzzi XXL
-- **Descripción:** Ático exclusivo en 4ª planta con terraza y piscina privada (piscina climatizada en invierno; descubierta y a temperatura ambiente en verano) y jacuzzi XXL. Ideal para escapadas en pareja, aniversarios y cumpleaños.
-- **Equipamiento:** Piscina privada, jacuzzi XXL, cama de matrimonio (135 cm), sofá chaise longue, ducha de cabina, Smart TV 43", WiFi gratuito, climatización, nevera, microondas, cafetera, toallas, albornoces, sábanas, gel, champú y secador.
-- **Capacidad:** Máximo 2 personas en turno de Noche o Día Entero. En turno de Día se admiten hasta 4 personas (suplemento de 10 € por persona extra).
+- **Descripción:** Ático exclusivo en 4ª planta con terraza y piscina privada de agua caliente en invierno (en verano descubierta y con temperatura regulada para el disfrute de los inquilinos) y jacuzzi XXL. Ideal para escapadas y celebraciones románticas en pareja.
+- **Equipamiento:** Piscina privada, jacuzzi XXL, cama de matrimonio (135 cm), sofá chaise longue, Smart TV 43", WiFi gratuito, climatización frío-calor, nevera, microondas, cafetera, toallas, albornoces, sábanas, gel, champú y secador.
+- **Capacidad:** Máximo 2 personas en turno de Noche o Día Entero. En turno de Día se admiten hasta 4 personas (con suplemento extra).
 - **Horarios:**
   - Jornada Día: 13:00 a 20:00
   - Jornada Noche: 22:00 a 11:00 (día siguiente)
   - Día Entero (entrada mañana): 13:00 a 11:00 (día siguiente)
   - Día Entero (entrada noche): 22:00 a 20:00 (día siguiente)
-- **Acceso:** Ascensor hasta la planta inferior más un pequeño tramo de escaleras.
+- **Acceso:** 4ª planta, acceso solo por ascensor.
 
 ### 2. Estudio con jacuzzi XXL (sin piscina)
-- **Descripción:** Amplio estudio privado enfocado a parejas con jacuzzi XXL y zona de descanso.
-- **Equipamiento:** Jacuzzi XXL, cama de matrimonio (135 cm), sofá chaise longue, ducha de cabina, Smart TV 43", WiFi gratuito, climatización, nevera, microondas, cafetera, toallas, albornoces, sábanas, gel, champú y secador.
+- **Descripción:** Espacio amplio y privado enfocado a parejas con jacuzzi XXL y sofá chaise longue.
+- **Equipamiento:** Jacuzzi XXL, cama de matrimonio (135 cm), sofá chaise longue, Smart TV 43", WiFi gratuito, climatización frío-calor, nevera, microondas, cafetera, toallas, albornoces, sábanas, gel, champú y secador.
 - **Capacidad:** Máximo 2 personas.
 - **Horarios:**
   - Jornada Día: 11:30 a 18:30 (7 horas)
@@ -36,8 +36,8 @@
   - Día Entero (entrada noche): 20:00 a 18:30 (día siguiente)
 
 ### 3. Habitación con jacuzzi XXL (sin piscina)
-- **Descripción:** Suite privada romántica equipada con jacuzzi XXL y ducha de cabina.
-- **Equipamiento:** Jacuzzi XXL, cama de matrimonio (135 cm), ducha de cabina, Smart TV 43", WiFi gratuito, climatización, nevera, microondas, cafetera, toallas, albornoces, sábanas, gel, champú y secador.
+- **Descripción:** Opción íntima y más económica para parejas equipada con jacuzzi XXL privado.
+- **Equipamiento:** Jacuzzi XXL, cama de matrimonio (135 cm), Smart TV 43", WiFi gratuito, climatización frío-calor, nevera, microondas, cafetera, toallas, albornoces, sábanas, gel, champú y secador.
 - **Capacidad:** Máximo 2 personas.
 - **Horarios:**
   - Jornada Día: 13:30 a 19:30 (6 horas)
@@ -52,7 +52,7 @@
 - **Tarifas:** Los precios varían según la estancia, el día de la semana y la temporada; se consultan en tiempo real en https://naujaras.com/.
 - **Fianza:** 50 € en efectivo a la llegada, reembolsable íntegramente a la salida tras revisión si no hay desperfectos.
 - **Cambios de fecha:** No se realizan devoluciones por cancelación, pero se permite posponer la estancia acumulando el importe en un Monedero Virtual válido durante 6 meses (100 % del importe con 7 días o más de antelación; 50 % entre 7 días y 48 horas antes; sin cambios con menos de 48 horas).
-- **Normas clave:** No se admiten mascotas, prohibidas fiestas, prohibido fumar en el interior, no se permite cocinar (sí calentar comida o pedir a domicilio), obligatorio presentar DNI/pasaporte/carnet en el check-in y respetar el descanso vecinal (22:00 a 09:00). No dispone de parking privado (hay zona azul y parkings públicos cercanos).
+- **Normas clave:** No se admiten mascotas, prohibidas fiestas, prohibido fumar en el interior, no se permite cocinar (sí calentar comida o pedir a domicilio), obligatorio presentar DNI/pasaporte/carnet en el check-in y respetar el descanso vecinal (22:00 a 09:00). No hay parking privado, se aparca por las calles de alrededor; el parking público más cercano está a unos 12–15 minutos andando.
 
 ## Enlaces principales
 
